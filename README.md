@@ -1,5 +1,6 @@
 # Hi, I'm Iris 👋
 💻 **Developer · Linux enthusiast · Homelab enjoyer**
+🌐 **Portfolio : [nebuliris.fr](https://nebuliris.fr)**
 
 > **Nebuliris** = *Nebula + Iris*<br>
 > Apparently, naming projects after astronomical objects makes them **42% more pleasant.** ✨
@@ -36,15 +37,26 @@ Currently exploring **web development, systems, networking and self-hosting**.
 
 ### 📌 Featured projects
 
-🚧 **Currently building...**
+🎭 **[Alter Bot](https://github.com/Nebuliris/discord-alter-bot)**: a Discord bot for plural systems. Each alter gets its own name, avatar and colour, and messages are reposted as them through webhooks.
+<br><sub>Python · discord.py · SQLite</sub>
 
-More projects coming soon.
+🎲 **[Yams](https://github.com/Nebuliris/yams-but-project)**: a terminal Yahtzee game made for my computer science degree. It exports each game to JSON, and a [website](https://nebuliris.github.io/yams-but-project/) shows the summary with dice and themes.
+<br><sub>C# · JSON · HTML / CSS · JavaScript</sub>
+
+💬 **EchoTchat** *(in progress)*: a lightweight real-time chat app. The web interface is done and the relay server is being built.
+<br><sub>HTML · CSS · JavaScript</sub>
+
+➡️ More on my portfolio: **[nebuliris.fr](https://nebuliris.fr)**
 
 ---
 
 ### 📫 Find me
 
 <p align="center">
+
+<a href="https://nebuliris.fr">
+  <img src="https://img.shields.io/badge/Portfolio-nebuliris.fr-52d9c4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
 <a href="https://github.com/Nebuliris">
   <img src="https://img.shields.io/badge/GitHub-Nebuliris-181717?style=for-the-badge&logo=github" />
