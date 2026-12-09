@@ -37,11 +37,13 @@ Currently exploring **web development, systems, networking and self-hosting**.
 
 ### 📌 Featured projects
 
-🎭 **[Alter Bot](https://github.com/Nebuliris/discord-alter-bot)**: a Discord bot for plural systems. Each alter gets its own name, avatar and colour, and messages are reposted as them through webhooks.
-<br><sub>Python · discord.py · SQLite</sub>
+<a href="https://github.com/Nebuliris/discord-alter-bot">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=Nebuliris&repo=Nebuliris%2Fdiscord-alter-bot&show_owner=true&theme=prussian">
+</a>
 
-🎲 **[Yams](https://github.com/Nebuliris/yams-but-project)**: a terminal Yahtzee game made for my computer science degree. It exports each game to JSON, and a [website](https://nebuliris.github.io/yams-but-project/) shows the summary with dice and themes.
-<br><sub>C# · JSON · HTML / CSS · JavaScript</sub>
+<a href="https://github.com/Nebuliris/yams-but-project">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin?username=Nebuliris&repo=Nebuliris%2Fyams-but-project&show_owner=true&theme=prussian">
+</a>
 
 💬 **EchoTchat** *(in progress)*: a lightweight real-time chat app. The web interface is done and the relay server is being built.
 <br><sub>HTML · CSS · JavaScript</sub>
